@@ -1,0 +1,16 @@
+{
+  "rooms": {
+    "ABCD12": {
+      "score": 0,
+      "updatedAt": 0,
+      "rules": {
+        "faults": [
+          { "name": "Bulaşıkları unuttu", "points": -1 }
+        ],
+        "good": [
+          { "name": "Sürpriz kahve", "points": 1 }
+        ]
+      }
+    }
+  }
+}

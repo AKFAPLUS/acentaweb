@@ -1,0 +1,13 @@
+{
+"cli": { "version": ">= 13.0.0" },
+"build": {
+"controller": {
+"android": { "buildType": "apk" },
+"env": { "ROLE": "controller" }
+},
+"display": {
+"android": { "buildType": "apk" },
+"env": { "ROLE": "display" }
+}
+}
+}
